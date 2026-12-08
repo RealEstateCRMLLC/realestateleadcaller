@@ -1,0 +1,46 @@
+{
+  "version": "0.99.1",
+  "timestamp": 1780824225059,
+  "sessionId": "current",
+  "stats": {
+    "totalCount": 3,
+    "sessionCount": 1,
+    "workingCount": 2,
+    "longTermCount": 0,
+    "observationCount": 2,
+    "uniqueObservationCount": 2,
+    "promptCount": 0,
+    "sessionSummaryCount": 0,
+    "session": 1,
+    "working": 2,
+    "long_term": 0,
+    "user": 0,
+    "agent": 0,
+    "project": 3,
+    "discovery": 0,
+    "decision": 0,
+    "progress": 0,
+    "warning": 2,
+    "fix": 0
+  },
+  "recentContext": [
+    {
+      "content": "JIT tool context for browser_screenshot:\nFocus query: browser_screenshot\nPotentially relevant observations:\n- take_screenshot failed — take_screenshot failed after 2467ms. Tool execution failed: Tool take_screenshot not found in any connected MCP server. (warning · take_screenshot)\nUse only the parts that still match the current intent; ignore stale context.",
+      "metadata": {
+        "source": "pre_tool_context",
+        "tags": [
+          "tool-context",
+          "pre-tool",
+          "browser_screenshot"
+        ],
+        "toolName": "browser_screenshot",
+        "query": "browser_screenshot",
+        "matchedPaths": [],
+        "observationCount": 1,
+        "summaryCount": 0,
+        "preview": "JIT context: 1 observation"
+      }
+    }
+  ],
+  "notes": "Automatic background handoff"
+}

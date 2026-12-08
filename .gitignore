@@ -41,3 +41,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# SENSITIVE / GENERATED stores - contain leaked API keys (OpenRouter, Jules) captured in
+# agent memory; kept on local disk only, never committed (secret-scanning block).
+# The redacted searchable memory is committed at .hypercode/agent_memory/memories.json
+data/lancedb/
+*.db
+
+# Raw session transcripts (gzipped) captured live API keys; kept on disk only.
+# Distilled/redacted memory committed at .hypercode/agent_memory/memories.json
+.hypercode/imported_sessions/

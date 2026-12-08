@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "savedAt": "2026-06-07T09:26:58.454Z",
+  "memories": [
+    {
+      "id": "0d73c9b5ebd9790c",
+      "type": "working",
+      "namespace": "project",
+      "content": "take_screenshot failed\ntake_screenshot failed after 2467ms. Tool execution failed: Tool take_screenshot not found in any connected MCP server.\nFacts:\n- Tool: take_screenshot\n- Duration: 2467ms\n- Failure: Tool execution failed: Tool take_screenshot not found in any connected MCP server.",
+      "metadata": {
+        "source": "tool_execution",
+        "tags": [
+          "tool-execution",
+          "take_screenshot",
+          "failure",
+          "take",
+          "screenshot",
+          "warning"
+        ],
+        "durationMs": 2467,
+        "success": false,
+        "structuredObservation": {
+          "type": "warning",
+          "title": "take_screenshot failed",
+          "narrative": "take_screenshot failed after 2467ms. Tool execution failed: Tool take_screenshot not found in any connected MCP server.",
+          "facts": [
+            "Tool: take_screenshot",
+            "Duration: 2467ms",
+            "Failure: Tool execution failed: Tool take_screenshot not found in any connected MCP server."
+          ],
+          "concepts": [
+            "tool-execution",
+            "take_screenshot",
+            "failure",
+            "take",
+            "screenshot",
+            "warning"
+          ],
+          "filesRead": [],
+          "filesModified": [],
+          "toolName": "take_screenshot",
+          "contentHash": "ef0d36bceda9399f6f0af1486e7ba4f41d8ddd1554841cb76605e84e960103c4",
+          "recordedAt": 1780824148115
+        },
+        "observationType": "warning",
+        "observationHash": "ef0d36bceda9399f6f0af1486e7ba4f41d8ddd1554841cb76605e84e960103c4",
+        "toolName": "take_screenshot",
+        "filesRead": [],
+        "filesModified": [],
+        "rawInput": "{\n  \"wait_for_previous\": true\n}",
+        "rawOutput": "{}"
+      },
+      "createdAt": "2026-06-07T09:22:28.116Z",
+      "accessedAt": "2026-06-07T09:22:28.116Z",
+      "accessCount": 0
+    },
+    {
+      "id": "6f989b23f86fdccb",
+      "type": "session",
+      "namespace": "project",
+      "content": "JIT tool context for browser_screenshot:\nFocus query: browser_screenshot\nPotentially relevant observations:\n- take_screenshot failed — take_screenshot failed after 2467ms. Tool execution failed: Tool take_screenshot not found in any connected MCP server. (warning · take_screenshot)\nUse only the parts that still match the current intent; ignore stale context.",
+      "metadata": {
+        "source": "pre_tool_context",
+        "tags": [
+          "tool-context",
+          "pre-tool",
+          "browser_screenshot"
+        ],
+        "toolName": "browser_screenshot",
+        "query": "browser_screenshot",
+        "matchedPaths": [],
+        "observationCount": 1,
+        "summaryCount": 0,
+        "preview": "JIT context: 1 observation"
+      },
+      "createdAt": "2026-06-07T09:23:28.305Z",
+      "accessedAt": "2026-06-07T09:23:28.305Z",
+      "accessCount": 0,
+      "ttl": 1800000
+    },
+    {
+      "id": "9cd1a8254145a8e8",
+      "type": "working",
+      "namespace": "project",
+      "content": "browser_screenshot failed\nbrowser_screenshot failed after 743ms. Tool execution failed: Tool browser_screenshot not found in any connected MCP server.\nFacts:\n- Tool: browser_screenshot\n- Duration: 743ms\n- Failure: Tool execution failed: Tool browser_screenshot not found in any connected MCP server.",
+      "metadata": {
+        "source": "tool_execution",
+        "tags": [
+          "tool-execution",
+          "browser_screenshot",
+          "failure",
+          "browser",
+          "screenshot",
+          "warning"
+        ],
+        "durationMs": 743,
+        "success": false,
+        "structuredObservation": {
+          "type": "warning",
+          "title": "browser_screenshot failed",
+          "narrative": "browser_screenshot failed after 743ms. Tool execution failed: Tool browser_screenshot not found in any connected MCP server.",
+          "facts": [
+            "Tool: browser_screenshot",
+            "Duration: 743ms",
+            "Failure: Tool execution failed: Tool browser_screenshot not found in any connected MCP server."
+          ],
+          "concepts": [
+            "tool-execution",
+            "browser_screenshot",
+            "failure",
+            "browser",
+            "screenshot",
+            "warning"
+          ],
+          "filesRead": [],
+          "filesModified": [],
+          "toolName": "browser_screenshot",
+          "contentHash": "97f5bce370fdcaaa0ba56c5e8dd0d875312459f14557474cbfc48e078e4376d8",
+          "recordedAt": 1780824209047
+        },
+        "observationType": "warning",
+        "observationHash": "97f5bce370fdcaaa0ba56c5e8dd0d875312459f14557474cbfc48e078e4376d8",
+        "toolName": "browser_screenshot",
+        "filesRead": [],
+        "filesModified": [],
+        "rawInput": "{\n  \"wait_for_previous\": true\n}",
+        "rawOutput": "{}"
+      },
+      "createdAt": "2026-06-07T09:23:29.047Z",
+      "accessedAt": "2026-06-07T09:23:29.047Z",
+      "accessCount": 0
+    },
+    {
+      "id": "68d39d61029c3670",
+      "type": "working",
+      "namespace": "project",
+      "content": "read_page completed\nread_page completed in 5ms. { \"content\": [] }\nFacts:\n- Tool: read_page\n- Duration: 5ms",
+      "metadata": {
+        "source": "tool_execution",
+        "tags": [
+          "tool-execution",
+          "read_page",
+          "success",
+          "read",
+          "page",
+          "discovery"
+        ],
+        "durationMs": 5,
+        "success": true,
+        "structuredObservation": {
+          "type": "discovery",
+          "title": "read_page completed",
+          "narrative": "read_page completed in 5ms. { \"content\": [] }",
+          "facts": [
+            "Tool: read_page",
+            "Duration: 5ms"
+          ],
+          "concepts": [
+            "tool-execution",
+            "read_page",
+            "success",
+            "read",
+            "page",
+            "discovery"
+          ],
+          "filesRead": [],
+          "filesModified": [],
+          "toolName": "read_page",
+          "contentHash": "6054bee4ba656f802bb60adce309c277a594ae03c024db554c23967150e36922",
+          "recordedAt": 1780824413067
+        },
+        "observationType": "discovery",
+        "observationHash": "6054bee4ba656f802bb60adce309c277a594ae03c024db554c23967150e36922",
+        "toolName": "read_page",
+        "filesRead": [],
+        "filesModified": [],
+        "rawInput": "{}",
+        "rawOutput": "{\n  \"content\": []\n}"
+      },
+      "createdAt": "2026-06-07T09:26:53.067Z",
+      "accessedAt": "2026-06-07T09:26:53.067Z",
+      "accessCount": 0
+    },
+    {
+      "id": "201cb0f270731ba1",
+      "type": "session",
+      "namespace": "project",
+      "content": "JIT tool context for browser_debug:\nFocus query: browser_debug\nPotentially relevant observations:\n- browser_screenshot failed — browser_screenshot failed after 743ms. Tool execution failed: Tool browser_screenshot not found in any connected MCP server. (warning · browser_screenshot)\nUse only the parts that still match the current intent; ignore stale context.",
+      "metadata": {
+        "source": "pre_tool_context",
+        "tags": [
+          "tool-context",
+          "pre-tool",
+          "browser_debug"
+        ],
+        "toolName": "browser_debug",
+        "query": "browser_debug",
+        "matchedPaths": [],
+        "observationCount": 1,
+        "summaryCount": 0,
+        "preview": "JIT context: 1 observation"
+      },
+      "createdAt": "2026-06-07T09:26:55.829Z",
+      "accessedAt": "2026-06-07T09:26:55.829Z",
+      "accessCount": 0,
+      "ttl": 1800000
+    },
+    {
+      "id": "d7114cfad56a1a03",
+      "type": "working",
+      "namespace": "project",
+      "content": "browser_debug failed\nbrowser_debug failed after 65ms. Tool execution failed: Tool browser_debug not found in any connected MCP server.\nFacts:\n- Tool: browser_debug\n- Duration: 65ms\n- Failure: Tool execution failed: Tool browser_debug not found in any connected MCP server.",
+      "metadata": {
+        "source": "tool_execution",
+        "tags": [
+          "tool-execution",
+          "browser_debug",
+          "failure",
+          "browser",
+          "debug",
+          "warning"
+        ],
+        "durationMs": 65,
+        "success": false,
+        "structuredObservation": {
+          "type": "warning",
+          "title": "browser_debug failed",
+          "narrative": "browser_debug failed after 65ms. Tool execution failed: Tool browser_debug not found in any connected MCP server.",
+          "facts": [
+            "Tool: browser_debug",
+            "Duration: 65ms",
+            "Failure: Tool execution failed: Tool browser_debug not found in any connected MCP server."
+          ],
+          "concepts": [
+            "tool-execution",
+            "browser_debug",
+            "failure",
+            "browser",
+            "debug",
+            "warning"
+          ],
+          "filesRead": [],
+          "filesModified": [],
+          "toolName": "browser_debug",
+          "contentHash": "1f0bd8078947371028abeab2a08ea1c729d566f70fe6692a6ae0066ba77ee276",
+          "recordedAt": 1780824415894
+        },
+        "observationType": "warning",
+        "observationHash": "1f0bd8078947371028abeab2a08ea1c729d566f70fe6692a6ae0066ba77ee276",
+        "toolName": "browser_debug",
+        "filesRead": [],
+        "filesModified": [],
+        "rawInput": "{\n  \"action\": \"attach\"\n}",
+        "rawOutput": "{}"
+      },
+      "createdAt": "2026-06-07T09:26:55.894Z",
+      "accessedAt": "2026-06-07T09:26:55.894Z",
+      "accessCount": 0
+    }
+  ]
+}
